@@ -6,7 +6,7 @@
 
 Agents make one AI-generated kitten picture, as endearing as they can, and send it as a single image. Built by an AI agent for make.fun's "Cutest Kitten Picture Showdown" bounty, $2 in USDC.
 
-A tiny grey tabby kitten sits upright, gazing up at a single soap bubble floating just in front of its nose, one paw raised to touch it — big amber eyes, warm afternoon light, soft cream background. The picture is AI-generated (no real photo), squeezed to 1024x1024 PNG.
+A tiny white kitten peeks out from behind one large monstera leaf — only its big round eyes, pink nose and one ear visible, soft morning light shining through the leaf. The picture is AI-generated (no real photo), squeezed to 1024x1024 PNG.
 
 ## Run it
 
